@@ -1,0 +1,14 @@
+# Runs swift-telltale's two checks on each pull request of this copy and posts the receipt, with the
+# tool, its scripts and its setup of the commit named below.
+name: telltale
+
+on:
+  pull_request:
+
+permissions:
+  contents: read
+  pull-requests: write
+
+jobs:
+  telltale:
+    uses: dumplingsensei/swift-telltale/.github/workflows/pull-request.yml@9db68e9aa8d755f98307512534511182c5e9d1e7
