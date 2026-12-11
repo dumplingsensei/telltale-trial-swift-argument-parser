@@ -1,0 +1,13 @@
+# Makes the caches swift-telltale's checks read, on the default branch, with the setup of the commit
+# named below. Started by hand.
+name: telltale caches
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  caches:
+    uses: dumplingsensei/swift-telltale/.github/workflows/caches-call.yml@9db68e9aa8d755f98307512534511182c5e9d1e7
